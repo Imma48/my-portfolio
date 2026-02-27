@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Immaculate</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="images/logo.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">Immaculate Chelangat</div>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle dark mode"
+        >
+          <svg
+            class="sun-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg
+            class="moon-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <!-- <img
+          src="images/profile.png"
+          alt="Profile Picture"
+          class="profile-pic"
+        /> -->
+        <h1>
+          Hey, I'm Immaculate Chelangat- I build systems that solve real
+          problems.
+        </h1>
+        <p class="subtitle" id="typing"></p>
+        <a href="#projects" class="cta-button">View My Work</a>
+        <div class="scroll-down-arrow">
+          <p>scroll down</p>
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          I'm a passionate developer with experience in creating web
+          applications using modern technologies. I love turning ideas into
+          reality through code and creating beautiful, functional user
+          experiences.
+        </p>
+        <p>
+          When I'm not coding, you can find me learning new technologies,
+          contributing to open source, or exploring creative projects.
+        </p>
+        <p>
+          I am looking for internship opportunities as a frontend developer .
+        </p>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-image">
+              <img src="images/dukaletu.png" alt="Project 1" />
+            </div>
+            <h3>DukaLetu</h3>
+            <p>An e-commerce application built on React.</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">React</span>
+            </div>
+            <div class="project-links">
+              <a
+                href="https://github.com/Imma48/dukaletu"
+                class="project-link"
+                target="_blank"
+                >View Code</a
+              >
+              <a
+                href="https://imma48.github.io/dukaletu/"
+                class="project-link"
+                target="_blank"
+                >Live Demo</a
+              >
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="images/calculator.png" alt="basic-calculator" />
+            </div>
+            <h3>Basic Calculator</h3>
+            <p>A calculator that can perform basic mathematical operations.</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a
+                href="https://github.com/Imma48/Simple-calculator"
+                class="project-link"
+                target="_blank"
+                >View Code</a
+              >
+              <a
+                href="https://imma48.github.io/Simple-calculator/"
+                class="project-link"
+                target="_blank"
+                >Live Demo</a
+              >
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="images/clock.png" alt="digital-clock" />
+            </div>
+            <h3>Digital Clock</h3>
+            <p>A modern digital clock, displaying date and time</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a
+                href="https://github.com/Imma48/digital-clock-practice"
+                class="project-link"
+                target="_blank"
+                >View Code</a
+              >
+              <a
+                href="https://imma48.github.io/digital-clock-practice/"
+                class="project-link"
+                target="_blank"
+                >Live Demo</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2>Skills & Technologies</h2>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript/React</li>
+              <li>Responsive Design</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>Tools & Platforms</h3>
+            <ul>
+              <li>Git & GitHub</li>
+              <li>Chrome DevTools</li>
+              <li>Figma</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>Soft Skills</h3>
+            <ul>
+              <li>Problem Solving</li>
+              <li>Communication</li>
+              <li>Team Collaboration</li>
+              <li>Project Management</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Get In Touch</h2>
+        <p>
+          Feel free to reach out to me via email or connect on social media.
+        </p>
+        <div class="contact-content">
+          <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Jane Doe" required />
+            <input type="email" placeholder="xyz@gmail.com" required />
+            <textarea
+              placeholder="Your Message..."
+              rows="5"
+              required
+            ></textarea>
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+          <div class="social-links">
+            <a
+              href="https://github.com/Imma48"
+              class="social-link"
+              target="_blank"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/immaculate-chelangat-234b81216/"
+              class="social-link"
+              target="_blank"
+              ><i class="fa-brands fa-linkedin"></i
+            ></a>
+            <a
+              href="mailto:emmachela48@gmail.com"
+              class="social-link"
+              target="_blank"
+              ><i class="fa-regular fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>
+        &copy; <span id="currentYear"></span> Immaculate. All rights reserved.
+      </p>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
